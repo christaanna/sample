@@ -1,0 +1,27 @@
+.chat-window {
+    width: 380px;
+    height: 600px;
+    max-width: calc(100vw - 48px);
+    max-height: calc(100vh - 120px);
+    display: flex;
+    flex-direction: column;
+    border-radius: var(--radius-xl) var(--radius-xl) var(--radius-sm) var(--radius-xl);
+    overflow: hidden;
+    background: var(--bg-glass-heavy);
+    /* Slightly darker for better contrast */
+}
+
+@media (max-width: 480px) {
+    .chat-window {
+        width: 100vw;
+        height: 100vh;
+        border-radius: 0;
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        z-index: 1001;
+        /* Above launcher */
+    }
+}

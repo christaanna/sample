@@ -1,0 +1,38 @@
+.launcher-btn {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: var(--primary-gradient);
+    position: relative;
+    box-shadow: 0 4px 14px rgba(255, 107, 0, 0.4);
+    /* Override glass panel background for this specific button to have the gradient */
+}
+
+/* Add a subtle pulse animation on hover or when idle if desired */
+.launcher-btn::after {
+    content: '';
+    position: absolute;
+    top: -4px;
+    left: -4px;
+    right: -4px;
+    bottom: -4px;
+    background: inherit;
+    filter: blur(8px);
+    z-index: -1;
+    opacity: 0.6;
+    border-radius: 50%;
+}
+
+.icon-container {
+    position: relative;
+    width: 28px;
+    height: 28px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

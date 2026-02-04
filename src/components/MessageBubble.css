@@ -1,0 +1,45 @@
+.message-row {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 4px;
+    max-width: 85%;
+}
+
+.bot-row {
+    align-self: flex-start;
+}
+
+.user-row {
+    align-self: flex-end;
+    align-items: flex-end;
+}
+
+.message-bubble {
+    padding: 12px 16px;
+    font-size: 14px;
+    line-height: 1.5;
+    color: var(--text-primary);
+    position: relative;
+}
+
+.bot-bubble {
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 12px 12px 12px 2px;
+    backdrop-filter: blur(10px);
+}
+
+.user-bubble {
+    background: var(--primary-gradient);
+    border-radius: 12px 12px 2px 12px;
+    box-shadow: 0 4px 12px rgba(255, 107, 0, 0.25);
+    font-weight: 500;
+}
+
+.message-time {
+    font-size: 10px;
+    color: var(--text-muted);
+    margin-top: 4px;
+    margin-left: 4px;
+    margin-right: 4px;
+}

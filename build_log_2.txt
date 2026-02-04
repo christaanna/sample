@@ -1,0 +1,101 @@
+﻿
+> sample@0.0.0 build
+> vite build
+
+[36mvite v7.3.1 [32mbuilding client environment for production...[36m[39m
+transforming...
+[32mΓ£ô[39m 2115 modules transformed.
+node.exe : [31mΓ£ù[39m 
+Build failed in 2.00s
+At line:1 char:1
++ & "C:\Program 
+Files\nodejs/node.exe" 
+"C:\Program 
+Files\nodejs/node_mo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo        
+      : NotSpecified: (  
+  [31mΓ£ù[39m Build fa   
+ iled in 2.00s:String)    
+ [], RemoteException
+    + FullyQualifiedError 
+   Id : NativeCommandErr  
+  or
+ 
+[31merror during build:
+[31msrc/components/ChatWi
+ndow.jsx (3:7): "default" 
+is not exported by "src/co
+mponents/ChatBody.jsx", 
+imported by "src/component
+s/ChatWindow.jsx".[31m
+file: [36mD:/Practice/sam
+ple/src/components/ChatWin
+dow.jsx:3:7[31m
+[33m
+1: import { motion } from 
+'framer-motion';
+2: import ChatHeader from 
+'./ChatHeader';
+3: import ChatBody from 
+'./ChatBody';
+          ^
+4: import ChatInput from 
+'./ChatInput';
+5: import 
+'./ChatWindow.css';
+[31m
+    at getRollupError (fil
+e:///D:/Practice/sample/no
+de_modules/rollup/dist/es/
+shared/parseAst.js:402:41)
+    at error (file:///D:/P
+ractice/sample/node_module
+s/rollup/dist/es/shared/pa
+rseAst.js:398:42)
+    at Module.error (file:
+///D:/Practice/sample/node
+_modules/rollup/dist/es/sh
+ared/node-entry.js:17040:1
+6)
+    at 
+Module.traceVariable (file
+:///D:/Practice/sample/nod
+e_modules/rollup/dist/es/s
+hared/node-entry.js:17452:
+29)
+    at 
+ModuleScope.findVariable (
+file:///D:/Practice/sample
+/node_modules/rollup/dist/
+es/shared/node-entry.js:15
+070:39)
+    at ReturnValueScope.fi
+ndVariable (file:///D:/Pra
+ctice/sample/node_modules/
+rollup/dist/es/shared/node
+-entry.js:5673:38)
+    at FunctionBodyScope.f
+indVariable (file:///D:/Pr
+actice/sample/node_modules
+/rollup/dist/es/shared/nod
+e-entry.js:5673:38)
+    at Identifier.bind (fi
+le:///D:/Practice/sample/n
+ode_modules/rollup/dist/es
+/shared/node-entry.js:5447
+:40)
+    at 
+CallExpression.bind (file:
+///D:/Practice/sample/node
+_modules/rollup/dist/es/sh
+ared/node-entry.js:2825:28
+)
+    at 
+CallExpression.bind (file:
+///D:/Practice/sample/node
+_modules/rollup/dist/es/sh
+ared/node-entry.js:12179:1
+5)[39m

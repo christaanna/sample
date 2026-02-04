@@ -1,0 +1,41 @@
+.file-upload-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    border-radius: 12px;
+    border: 1px dashed rgba(255, 255, 255, 0.2);
+    background: rgba(255, 255, 255, 0.03);
+    margin-top: 8px;
+    margin-bottom: 8px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.file-upload-card:hover {
+    background: rgba(255, 255, 255, 0.06);
+}
+
+.upload-icon-wrapper {
+    background: rgba(249, 115, 22, 0.1);
+    padding: 12px;
+    border-radius: 50%;
+    margin-bottom: 12px;
+}
+
+.upload-text {
+    text-align: center;
+}
+
+.upload-title {
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--text-primary);
+    margin-bottom: 2px;
+}
+
+.upload-subtitle {
+    font-size: 11px;
+    color: var(--text-muted);
+}
